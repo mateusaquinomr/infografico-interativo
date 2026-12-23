@@ -1,247 +1,157 @@
-````markdown
-<p align="center">
-  <img src="./docs/images/home.gif" alt="Preview do Infográfico Interativo" width="100%">
-</p>
+<h1 align="center">Infográfico Interativo – Livro das Formas de Expressão</h1>
 
-<h1 align="center">
-  Infográfico Interativo – Livro das Formas de Expressão
-</h1>
+<p align="center">   An interactive web application for exploring and promoting Brazilian intangible cultural heritage. </p>
+
+<p align="center">   <strong>English</strong> | <a href="README.pt-BR.md">Português (BR)</a> </p>
 
 <p align="center">
-  Um infográfico web interativo desenvolvido para difundir o patrimônio cultural imaterial brasileiro registrado pelo IPHAN por meio de Visualização da Informação, Design de Interação e UX/UI.
+<img src="web/docs/images/home.gif" alt="Interactive Infographic Preview" width="100%">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react" alt="React">
-  <img src="https://img.shields.io/badge/TypeScript-5.0-3178C6?logo=typescript" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite" alt="Vite">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
-</p>
+An interactive web application designed to promote Brazilian intangible cultural heritage through Information Visualization, Information Architecture, and User Experience and User Interface Design (UX/UI).
 
----
+The **Interactive Infographic – Book of Forms of Expression** provides an engaging digital experience for exploring cultural heritage registered by the National Institute of Historic and Artistic Heritage (IPHAN), organizing information into interactive visual elements that facilitate content discovery and understanding.
 
-# Sobre o Projeto
+The project was developed as part of an undergraduate thesis in Digital Systems and Media at the Federal University of Ceará (UFC), combining software development, interaction design, and cultural heritage research.
 
-O **Infográfico Interativo – Livro das Formas de Expressão** é uma aplicação web desenvolvida como Trabalho de Conclusão de Curso (TCC) do Bacharelado em Sistemas e Mídias Digitais da Universidade Federal do Ceará (UFC).
+## About the Project
 
-O projeto aplica conceitos de **Visualização da Informação (Information Visualization)**, **Arquitetura da Informação**, **Design de Interação** e **UX/UI** para transformar informações sobre o patrimônio cultural imaterial brasileiro em uma experiência digital interativa.
+The application focuses on the **Book of Forms of Expression**, one of the official registration categories for Brazilian intangible cultural heritage maintained by IPHAN.
 
-A primeira versão apresenta os bens registrados no **Livro das Formas de Expressão**, pertencente ao sistema de registro de bens culturais imateriais do Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN), oferecendo uma navegação intuitiva e uma organização visual que facilita a exploração do conteúdo.
+It presents registered cultural assets through an interactive interface, allowing users to explore cultural manifestations and access detailed information through a structured visual experience.
 
-Embora esta versão seja voltada ao Livro das Formas de Expressão, toda a aplicação foi planejada para evoluir para uma plataforma completa de difusão do patrimônio cultural brasileiro.
+The project was designed with an extensible architecture, allowing the platform to evolve and incorporate other IPHAN registration books in the future.
 
----
+The repository follows a **monorepo architecture**, bringing together the frontend application and backend REST API.
 
-# Demonstração
+## Features
 
-🌐 **Acesse a aplicação**
+### Interactive Exploration
 
-https://infografico-interativo.vercel.app
+- **Interactive Navigation:** Explore the infographic through organized sections and visual elements.
+- **Cultural Heritage Cards:** Browse registered cultural assets through interactive cards.
+- **Detailed Information:** Access additional information through interactive overlays.
+- **Responsive Interface:** Explore the application across different screen sizes.
 
----
+### Content Management
 
-# Objetivos
+- **User Authentication:** Secure access to administrative features.
+- **Cultural Asset Management:** Create, view, update, and manage registered cultural assets.
+- **API Integration:** Retrieve and manage content through a REST API.
+- **Extensible Registration Structure:** Architecture prepared to support additional IPHAN registration books.
 
-- Promover a difusão do patrimônio cultural imaterial brasileiro.
-- Facilitar a exploração dos bens registrados pelo IPHAN.
-- Aplicar princípios de Visualização da Informação em ambiente web.
-- Desenvolver uma interface intuitiva baseada em feature-based.
-- Explorar recursos de Design de Interação para apresentação de conteúdos culturais.
-- Estruturar uma aplicação escalável preparada para futuras expansões.
+## Technologies
 
----
-
-# Contexto
-
-O Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN) organiza o patrimônio cultural imaterial brasileiro em diferentes **Livros de Registro**, cada um dedicado a um conjunto específico de manifestações culturais.
-
-Esta primeira versão contempla exclusivamente o **Livro das Formas de Expressão**, responsável por reunir manifestações como:
-
-- Literatura de Cordel;
-- Roda de Capoeira;
-- Matrizes do Samba no Rio de Janeiro;
-- Demais bens culturais registrados nesta categoria.
-
-O objetivo é apresentar essas manifestações por meio de uma experiência digital capaz de tornar informações históricas e culturais mais acessíveis ao público.
-
----
-
-# Funcionalidades
-
-## Implementadas
-
-- Navegação por seções.
-- Interface responsiva.
-- Cards interativos dos bens culturais.
-- Overlay com informações detalhadas.
-- Organização baseada em Arquitetura da Informação.
-- Hierarquia visual para facilitar a compreensão do conteúdo.
-- Experiência otimizada para exploração dos bens culturais.
-
-## Arquitetura preparada para
-
-- Integração com API REST.
-- Carregamento dinâmico dos conteúdos.
-- Cadastro de novos bens culturais.
-- Edição das informações existentes.
-- Inclusão de novos Livros de Registro.
-- Painel administrativo para gerenciamento do acervo.
-- Persistência de dados em banco de dados.
-
----
-
-# Tecnologias
+### Frontend
 
 - React
 - TypeScript
 - Vite
 - HTML5
 - CSS3
+- Tailwind CSS
 
----
+### Backend
 
-# Arquitetura da Aplicação
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 
-O projeto foi concebido utilizando uma arquitetura desacoplada entre **Frontend** e **Backend**, permitindo maior escalabilidade, reutilização de serviços e facilidade de manutenção.
+## Architecture
 
-```text
-                 Usuário
-                    │
-                    ▼
-        React + TypeScript (Frontend)
-                    │
-             Requisições HTTP
-                    │
-                    ▼
-              API REST (Backend)
-                    │
-                    ▼
-              Banco de Dados
-```
-
-Embora este repositório contenha apenas o frontend da aplicação, sua estrutura foi projetada para integração com um backend responsável pelo gerenciamento do conteúdo apresentado no infográfico.
-
-Essa arquitetura permite que todas as informações exibidas sejam carregadas dinamicamente, tornando possível administrar o sistema sem necessidade de alterações no código da interface.
-
----
-
-# Estrutura do Projeto
+The project uses a **monorepo architecture**, keeping the frontend and backend applications within a single repository.
 
 ```text
-src/
+infografico-interativo/
 │
-├── assets/
-├── shared/
-│   ├── components/
-├── features/
-│   ├── admin/
-│   ├── auth/
-│   ├── home/
-│   ├── bem/
-│   ├── registry-books/
-├── styles/
-├── services/
-└── App.tsx
+├── web/                    # Frontend application
+│   ├── src/
+│   ├── public/
+│   └── docs/
+│       └── images/
+│
+├── api/                    # Backend REST API
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── scripts/
+│   └── server.js
+│
+├── README.md
+└── README.pt-BR.md
 ```
 
----
+### Frontend - Web
 
-# Visualização da Informação
+Responsible for the user interface and interactive experience, presenting cultural heritage information through visual elements, organized sections, and detailed content views.
 
-Diferentemente de dashboards tradicionais, este projeto aplica princípios de **Information Visualization (InfoVis)** para organizar e apresentar informações culturais de forma clara e interativa.
+### Backend - API
 
-Entre as estratégias utilizadas destacam-se:
+Responsible for authentication, business logic, and cultural asset management, providing REST endpoints consumed by the frontend application.
 
-- Organização hierárquica das informações.
-- Segmentação do conteúdo em seções.
-- Modularização por meio de cards.
-- Divulgação progressiva das informações através de overlays.
-- Navegação contextual.
-- Uso de ilustrações como apoio visual.
-- Redução da carga cognitiva durante a exploração do conteúdo.
+The API follows a modular architecture, separating responsibilities across controllers, models, routes, and middleware.
 
-Esses princípios são amplamente utilizados em sistemas de visualização de dados, dashboards e plataformas analíticas, sendo adaptados neste projeto ao contexto da difusão do patrimônio cultural.
+## Information Visualization and Design
 
----
+The project applies Information Visualization principles to transform cultural information into an accessible and interactive digital experience.
 
-# Design
+Key approaches include:
 
-O desenvolvimento da interface foi fundamentado nos princípios de:
+- Hierarchical information organization.
+- Content segmentation into thematic sections.
+- Visual representation through interactive cards.
+- Progressive disclosure of information using overlays.
+- Contextual navigation.
+- Illustrations as visual support for cultural content.
+- Responsive interface design.
 
-- Visualização da Informação;
-- Arquitetura da Informação;
-- UX Design;
-- Design de Interação;
-- Hierarquia Visual;
-- Design Responsivo;
-- Acessibilidade.
+The interface was developed based on principles of:
 
-As ilustrações utilizadas na plataforma foram desenvolvidas exclusivamente para o projeto, contribuindo para reforçar a identidade visual e facilitar a compreensão das manifestações culturais apresentadas.
+- Information Visualization.
+- Information Architecture.
+- User Experience (UX).
+- User Interface Design (UI).
+- Interaction Design.
+- Human-Computer Interaction (HCI).
+- Accessibility.
 
----
+## Demonstration
 
-# Roadmap
+**Live application:**
 
-## Concluído
+[https://infografico-interativo.vercel.app](https://infografico-interativo.vercel.app)
 
-- [x] Estrutura da aplicação.
-- [x] Integração completa com o backend.
-- [x] Livro das Formas de Expressão.
-- [x] Cadastro de novos bens culturais.
-- [x] Edição de conteúdos.
-- [x] Painel administrativo.
-- [x] Interface responsiva.
+## Screenshots
 
-## Planejado
+| Home | Cultural Heritage Cards | Detailed Information |
+| :--: | :---------------------: | :------------------: |
+|      |                         |                      |
 
-- [ ] Inclusão do Livro dos Saberes.
-- [ ] Inclusão do Livro das Celebrações.
-- [ ] Inclusão do Livro dos Lugares.
+## Project Status
 
----
+The initial version of the platform is implemented, featuring the Book of Forms of Expression and its content management functionality.
 
-# Capturas de Tela
+Future development may include additional IPHAN registration books:
 
-| Página Inicial | Livro das Formas | Informações |
-|----------------|------------------|-------------|
-| ![](docs/images/home.png) | ![](docs/images/cards.png) | ![](docs/images/overlay.png) |
+- Book of Knowledge.
+- Book of Celebrations.
+- Book of Places.
 
----
+## Team
 
-# Competências Aplicadas
+| Member               | Responsibilities                                                                                        |
+| -------------------- | ------------------------------------------------------------------------------------------------------- |
+| **Mateus de Aquino** | Full-Stack Development, Application Architecture, UX/UI Design, Information Visualization, and Research |
+| **Pamela de Castro** | Illustrations and Artwork                                                                               |
 
-Este projeto reúne conhecimentos em diferentes áreas do desenvolvimento e do design digital, incluindo:
+## Academic Project
 
-- Front-end Development and back-end integration.
-- React
-- TypeScript
-- Information Visualization
-- Information Architecture
-- UI/UX Design
-- Human-Computer Interaction (HCI)
-- Responsive Web Design
-- Digital Cultural Heritage
+This project was developed as an undergraduate thesis for the Bachelor's Degree in Digital Systems and Media at the Federal University of Ceará (UFC).
 
----
+The research explores how Information Visualization and Interaction Design principles can contribute to the digital dissemination of Brazilian intangible cultural heritage.
 
-# Equipe
+## License
 
-| Integrante | Responsabilidade |
-|------------|------------------|
-| **Mateus de Aquino** | Desenvolvimento Full-Stack, Arquitetura da Aplicação, UX/UI Design, Visualização da Informação e Pesquisa |
-| **Pamela de Castro** | Ilustrações e artes |
-
----
-
-# Projeto Acadêmico
-
-Este projeto foi desenvolvido como Trabalho de Conclusão de Curso (TCC) do Bacharelado em Sistemas e Mídias Digitais da Universidade Federal do Ceará (UFC).
-
-A pesquisa teve como objetivo elaborar e desenvolver uma aplicação web completa seguindo princípios de Visualização da Informação e Design de Interação podem contribuir para a difusão digital do patrimônio cultural imaterial brasileiro.
-
----
-
-# Licença
-
-Este projeto foi desenvolvido para fins acadêmicos e de pesquisa.
-````
+This project was developed for academic and research purposes.
