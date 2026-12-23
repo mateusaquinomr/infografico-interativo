@@ -10,7 +10,7 @@
 
 An interactive web application designed to promote Brazilian intangible cultural heritage through Information Visualization, Information Architecture, and User Experience and User Interface Design (UX/UI).
 
-The **Interactive Infographic – Book of Forms of Expression** provides an engaging digital experience for exploring cultural heritage registered by the National Institute of Historic and Artistic Heritage (IPHAN), organizing information into interactive visual elements that facilitate content discovery and understanding.
+The **Interactive Infographic - Book of Forms of Expression** provides an engaging digital experience for exploring cultural heritage registered by the National Institute of Historic and Artistic Heritage (IPHAN), organizing information into interactive visual elements that facilitate content discovery and understanding.
 
 The project was developed as part of an undergraduate thesis in Digital Systems and Media at the Federal University of Ceará (UFC), combining software development, interaction design, and cultural heritage research.
 
