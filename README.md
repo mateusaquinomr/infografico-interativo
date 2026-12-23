@@ -1,4 +1,4 @@
-<h1 align="center">Infográfico Interativo – Livro das Formas de Expressão</h1>
+<h1 align="center">Infográfico Interativo - Livro das Formas de Expressão</h1>
 
 <p align="center">   An interactive web application for exploring and promoting Brazilian intangible cultural heritage. </p>
 
