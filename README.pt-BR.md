@@ -1,4 +1,4 @@
-<h1 align="center">Infográfico Interativo – Livro das Formas de Expressão</h1>
+<h1 align="center">Infográfico Interativo - Livro das Formas de Expressão</h1>
 
 <p align="center">
   Uma aplicação web interativa para explorar e difundir o patrimônio cultural imaterial brasileiro.
@@ -14,7 +14,7 @@
 
 Uma aplicação web interativa desenvolvida para promover a difusão do patrimônio cultural imaterial brasileiro por meio da Visualização da Informação, Arquitetura da Informação e Design de Experiência e Interface do Usuário (UX/UI).
 
-O **Infográfico Interativo – Livro das Formas de Expressão** proporciona uma experiência digital para explorar os bens culturais registrados pelo Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN), organizando informações em elementos visuais interativos que facilitam a descoberta e a compreensão dos conteúdos.
+O **Infográfico Interativo - Livro das Formas de Expressão** proporciona uma experiência digital para explorar os bens culturais registrados pelo Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN), organizando informações em elementos visuais interativos que facilitam a descoberta e a compreensão dos conteúdos.
 
 O projeto foi desenvolvido como parte de um Trabalho de Conclusão de Curso (TCC) do Bacharelado em Sistemas e Mídias Digitais da Universidade Federal do Ceará (UFC), integrando desenvolvimento de software, design de interação e pesquisa em patrimônio cultural.
 
